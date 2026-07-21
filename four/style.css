@@ -5,3 +5,8 @@
 nav {
   background-color: aquamarine;
 }
+button {
+  border-radius: 5px;
+  padding-inline: 10px;
+background-color: aliceblue;
+}
