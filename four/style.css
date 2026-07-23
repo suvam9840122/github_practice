@@ -8,8 +8,14 @@ nav {
 button {
   border-radius: 5px;
   padding-inline: 10px;
+<<<<<<< HEAD
 background-color: aliceblue;
 }
 .res {
   background-color: red;
 }
+=======
+background-color: red;
+}
+/* set the sachhyam branch to button color to red */
+>>>>>>> sachhyam

@@ -4,6 +4,8 @@ btn.addEventListener('click', () => {
 });
 console.log('lets see how to resolve merge conflicts');
  
+console.log("modify in sacchyam branch");
+
 // Sample data
 const data = {
     student1: { name: "John", school: "SVI", age: 15 },
